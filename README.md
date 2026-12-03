@@ -1,19 +1,27 @@
-# Hi, I'm Jamie! 🤓
-Huge fan of Snoopy, coffee, and capturing moments through photography 📸.  
-Currently leveling up my dev skills 🐢
+# Hi, I'm Eunjeong (Jamie) Yang 👋
 
+Full-stack developer in Vancouver, BC — 2.5+ years building production web services with **Java/Spring Boot** and **React/Next.js** at a digital agency in Seoul.
+Now expanding my skills through a Web Development diploma. Trained in photography, so I care about how things look as much as how they work. ☕📷
 
-## 💁🏻 About Me
-- 🎓 Currently enrolled in the Web Development Co-op program at Cornerstone College  
-- 💻 Developed and maintained full-stack web applications, handling new features and maintenance  
-- 🔗 Built and integrated REST APIs, and worked with relational databases  
-- 🌐 Collaborated with designers and planners to deliver responsive, user-friendly interfaces  
-- 🏢 Previously worked at a Seoul-based digital agency, contributing to web and app projects
+🌐 **Portfolio:** [jamieyang.netlify.app](https://jamieyang.netlify.app) · 💼 **LinkedIn:** [eunjeong-yang](https://www.linkedin.com/in/eunjeong-yang/) · ✉️ [jamiejy927@gmail.com](mailto:jamiejy927@gmail.com)
 
+---
 
-## ⌨️ Tech Stack
-[![My Skills](https://skillicons.dev/icons?i=java,react,js,ts,html,css)](https://skillicons.dev)
+## 🛠 Featured projects
 
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **Avancado** | Vancouver pet community — sitter marketplace, in-app chat, pet-friendly map | Next.js · TypeScript · Prisma · PostgreSQL · Supabase | [Live](https://avancado-delta.vercel.app/) |
+| **Sessio** | Workshop & event registration with admin dashboard | Next.js · TypeScript · MongoDB · Zod | [Live](https://sessio-two-khaki.vercel.app/) |
+| **Trim Team** | Lawn-care booking with conflict-free scheduling | Next.js · TypeScript · PostgreSQL | [Live](https://trim-team.vercel.app/) |
+| **Cozy Cafe** | Cafe ordering app with cart, favourites and checkout | React · TypeScript · React Router | [Live](https://welcometocozycafe.netlify.app/) · [Code](https://github.com/jamiejy927/cozy-cafe) |
 
-## 📫 How to reach me
-- ✉️ [jamiejy927@gmail.com](mailto:jamiejy927@gmail.com)     <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/e14c7b4f-2f92-4237-9d8b-575396a9be92" />
+## 💼 Experience
+
+- **Software Developer, ETRIBE** (Seoul, 2022–2025) — built and maintained client platforms for SK, SK Telecom and Lotte: hotel booking, travel partnership and senior healthcare services.
+- Built REST APIs and business logic with Spring Boot, JPA and MySQL; worked closely with designers and planners to ship features end to end.
+
+## ⌨️ Tech stack
+
+[![Skills](https://skillicons.dev/icons?i=java,spring,js,ts,react,nextjs,nodejs,express,tailwind,html,css&perline=11)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=mysql,postgres,mongodb,prisma,supabase,redis,aws,vercel,netlify,git&perline=11)](https://skillicons.dev)
